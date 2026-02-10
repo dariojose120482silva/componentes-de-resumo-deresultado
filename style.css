@@ -1,0 +1,313 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: 'Hanken Grotesk', sans-serif;
+    background-color: hsl(221, 100%, 96%);
+}
+
+
+main {
+    display: flex;
+    flex-direction: row;
+    width: 700px;
+    min-height: 500px;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 30px;
+    gap: 20px;
+    padding-left: 0;
+    max-width: 1440px;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(241, 63%, 51%);
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    border-radius: 30px;
+    width: 50%;
+    min-height: 570px;
+    gap: 2.5rem;
+}
+
+.circulo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 250px;
+    height: 250px;
+    border-radius: 100%;
+    background: linear-gradient(rgb(52, 3, 176), hsla(241, 72%, 46%, 0));
+
+    color: hsl(0, 0%, 100%);
+    margin: 24px auto;
+    gap: 0.5rem;
+
+}
+
+.circulo strong {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.9rem;
+    font-weight: 700;
+    color: hsl(0, 0%, 100%);
+}
+
+.circulo span {
+    font-size: 1.3rem;
+    color: hsl(224, 47%, 65%);
+}
+
+h1 {
+    font-size: 2.120rem;
+    color: hsl(0, 0%, 100%);
+    font-weight: 700;
+}
+
+.h2 {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: hsl(211, 46%, 82%);
+}
+
+p {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.125rem;
+    color: hsl(211, 46%, 82%);
+    text-align: center;
+    max-width: 250px;
+}
+
+
+section {
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    gap: 20px;
+    width: 50%;
+    gap: 2.1rem;
+}
+
+.category-list {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    list-style: none;
+}
+
+.category div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.icon-desc {
+    gap: 15px;
+}
+
+.reaction {
+    background-color: hsla(0, 30%, 91%, 0.792);
+    padding: 15px 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.reacao {
+    color: hsl(0, 100%, 67%);
+    font-size: 1.125rem;
+    font-weight: 500;
+
+}
+
+
+.memory {
+    background-color: hsla(39, 45%, 91%, 0.534);
+    padding: 15px 20px;
+    border-radius: 10px;
+    display: flex
+}
+
+.memoria {
+    color: hsl(39, 100%, 56%);
+    font-size: 1.125rem;
+    font-weight: 500;
+
+}
+
+.verbal {
+    background-color: hsla(165, 52%, 88%, 0.534);
+    padding: 15px 20px;
+    border-radius: 10px;
+    display: flex
+}
+
+.verbais {
+    color: hsl(165, 95%, 38%);
+    font-size: 1.125rem;
+    font-weight: 500;
+
+}
+
+.visual {
+    background-color: hsla(235, 59%, 89%, 0.534);
+    padding: 15px 20px;
+    border-radius: 10px;
+    display: flex
+}
+
+.visuais {
+    color: hsl(235, 100%, 56%);
+    font-size: 1.125rem;
+    font-weight: 500;
+
+}
+
+strong {
+    color: hsl(224, 30%, 27%);
+    font-size: 1.125rem;
+    font-weight: 700;
+}
+
+span {
+    color: hsl(223, 15%, 53%);
+    font-size: 1.125rem;
+    font-weight: 400;
+}
+
+button {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 15px 0;
+    border-radius: 1px;
+    color: hsl(0, 0%, 100%);
+    background-color: hsl(224, 30%, 27%);
+    font-size: 1.125rem;
+    font-weight: 400;
+    border: none;
+    cursor: pointer;
+    border-radius: 30px;
+}
+
+
+
+@media (max-width: 768px) {
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        min-height: 100vh;
+        background-color: hsl(211, 46%, 82%);
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        max-height: 999px;
+        max-width: 400px;
+        gap: 10px;
+        border-radius: 2px;
+    }
+
+    header {
+        display: flex;
+        flex-direction: column;
+        min-width: 400px;
+        min-height: 300px;
+        
+        border-radius: 0 0 30px 30px;
+    }
+
+    .circulo {
+        width: 160px;
+        height: 160px;
+        margin: 10px auto;
+        gap: 0.3rem;
+    }
+
+        .circulo strong {
+        font-size: 3rem;
+    }
+    
+    .circulo span {
+        font-size: 1rem;
+    }
+
+     h1 {
+        font-size: 1.5rem;
+    }
+    
+    .h2 {
+        margin-top: 10px;
+        font-size: 1.2rem;
+    }
+    
+    p {
+        font-size: 1rem;
+        max-width: 280px;
+        margin-bottom: 10px;
+    }
+    
+    section {
+        width: 100%;
+        padding: 25px;
+        gap: 1.5rem;
+    }
+    
+    .category-list {
+        gap: 10px;
+    }
+    
+    .reaction,
+    .memory,
+    .verbal,
+    .visual {
+        padding: 15px;
+        gap: 10px;
+    }
+    
+    .reacao,
+    .memoria,
+    .verbais,
+    .visuais,
+    strong,
+    span {
+        font-size: 1rem;
+    }
+    
+    button {
+        margin-top: 10px;
+        padding: 18px 0;
+        font-size: 1.1rem;
+        border-radius: 30px;
+    }
+}
